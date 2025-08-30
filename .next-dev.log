@@ -1,0 +1,378 @@
+  ▲ Next.js 14.2.0
+  - Local:        http://localhost:4028
+
+ ✓ Starting...
+ ✓ Ready in 4.6s
+ ○ Compiling / ...
+ ✓ Compiled / in 8s (489 modules)
+ GET / 200 in 8491ms
+ ✓ Compiled in 3.8s (489 modules)
+ GET / 200 in 958ms
+ ✓ Compiled in 2.3s (489 modules)
+ ✓ Compiled in 2.1s (489 modules)
+ ✓ Compiled in 901ms (489 modules)
+ ✓ Compiled in 666ms (489 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1008ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1343ms
+ ✓ Compiled in 763ms (489 modules)
+ ✓ Compiled in 866ms (251 modules)
+ ✓ Compiled in 418ms (251 modules)
+ ✓ Compiled /_not-found in 295ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 623ms
+ ✓ Compiled in 897ms (253 modules)
+ ✓ Compiled in 607ms (490 modules)
+ ✓ Compiled in 479ms (489 modules)
+ ✓ Compiled in 1241ms (489 modules)
+ ✓ Compiled in 501ms (489 modules)
+ ✓ Compiled in 1234ms (489 modules)
+ ✓ Compiled in 1010ms (489 modules)
+ ✓ Compiled in 890ms (489 modules)
+ ✓ Compiled in 689ms (489 modules)
+ ✓ Compiled in 641ms (489 modules)
+ ✓ Compiled in 2.9s (489 modules)
+ ✓ Compiled in 748ms (489 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 698ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1069ms
+ ✓ Compiled in 753ms (492 modules)
+ ✓ Compiled in 1855ms (489 modules)
+ ✓ Compiled in 459ms (251 modules)
+ ✓ Compiled in 662ms (489 modules)
+ ✓ Compiled in 3.1s (489 modules)
+ ✓ Compiled in 754ms (489 modules)
+ ✓ Compiled in 3s (489 modules)
+ ✓ Compiled in 687ms (489 modules)
+ ✓ Compiled in 1750ms (489 modules)
+ ✓ Compiled in 919ms (489 modules)
+ ✓ Compiled in 601ms (489 modules)
+ ✓ Compiled in 681ms (489 modules)
+ ✓ Compiled in 600ms (489 modules)
+ ✓ Compiled in 466ms (489 modules)
+ ✓ Compiled in 1223ms (489 modules)
+ GET / 200 in 327ms
+ ✓ Compiled in 1703ms (489 modules)
+ GET / 200 in 282ms
+ ✓ Compiled in 3.1s (489 modules)
+ ✓ Compiled /_not-found in 412ms (477 modules)
+ GET /images 404 in 746ms
+ ✓ Compiled in 1801ms (492 modules)
+ GET /images/Ico 404 in 674ms
+ GET /images/Icon 404 in 43ms
+ ✓ Compiled in 357ms (492 modules)
+ GET /images/Icon 404 in 161ms
+ ✓ Compiled in 1739ms (492 modules)
+ GET /images/Icon%20Con 404 in 615ms
+ GET /images/Icon%20Conten 404 in 39ms
+ ✓ Compiled in 1139ms (492 modules)
+ GET /images/Icon%20Content 404 in 701ms
+ ✓ Compiled in 651ms (492 modules)
+ GET /images/Icon%20Content%20( 404 in 215ms
+ ✓ Compiled in 463ms (492 modules)
+ GET /images/Icon%20Content%20(1 404 in 82ms
+ ✓ Compiled in 1070ms (492 modules)
+ GET /images/Icon%20Content%20(1). 404 in 246ms
+ ✓ Compiled in 1257ms (492 modules)
+ GET /images/Icon%20Content%20(1).sv 404 in 467ms
+ ✓ Compiled in 1135ms (492 modules)
+ ✓ Compiled in 1268ms (492 modules)
+ ✓ Compiled in 678ms (489 modules)
+ ✓ Compiled in 606ms (489 modules)
+ ✓ Compiled in 581ms (489 modules)
+ ✓ Compiled in 535ms (489 modules)
+ ⨯ ./src/components/sections/PlatformFeatures.jsx
+Error: 
+  [31mx[0m Expected ',', got 'className'
+    ,-[[36;1;4mC:\Users\ACER\Downloads\connect_dubai\connect_dubai\src\components\sections\PlatformFeatures.jsx[0m:60:1]
+ [2m60[0m |         </div>
+ [2m61[0m |       </div>
+ [2m62[0m |       
+ [2m63[0m |       <h3 className="text-sm sm:text-base font-plus-jakarta font-semibold text-global-1 max-w-[15rem]">
+    : [31;1m          ^^^^^^^^^[0m
+ [2m64[0m |         {feature?.title}
+ [2m65[0m |       </h3>
+ [2m66[0m |       <p className="text-xs sm:text-sm font-plus-jakarta text-global-4 max-w-[15rem]">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/sections/PlatformFeatures.jsx
+./src/app/page.jsx
+ ✓ Compiled in 621ms (489 modules)
+ ✓ Compiled in 705ms (489 modules)
+ ✓ Compiled in 524ms (489 modules)
+ ✓ Compiled in 539ms (489 modules)
+ ✓ Compiled in 785ms (489 modules)
+ ✓ Compiled in 658ms (489 modules)
+ ✓ Compiled in 567ms (489 modules)
+ ✓ Compiled in 1062ms (489 modules)
+ GET / 200 in 413ms
+ ✓ Compiled in 618ms (489 modules)
+ ✓ Compiled in 2.1s (489 modules)
+ ✓ Compiled in 501ms (489 modules)
+ ✓ Compiled in 516ms (489 modules)
+ ✓ Compiled in 420ms (489 modules)
+ ✓ Compiled in 459ms (489 modules)
+ GET / 200 in 219ms
+ ✓ Compiled in 732ms (489 modules)
+ ✓ Compiled in 2.5s (489 modules)
+ ✓ Compiled in 547ms (489 modules)
+ ✓ Compiled in 533ms (489 modules)
+ ✓ Compiled in 461ms (489 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1158ms (477 modules)
+ ✓ Compiled in 652ms (492 modules)
+ ✓ Compiled in 521ms (492 modules)
+ ✓ Compiled in 710ms (492 modules)
+ ✓ Compiled in 643ms (492 modules)
+ ✓ Compiled in 575ms (492 modules)
+ ✓ Compiled in 696ms (492 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 869ms
+ GET / 200 in 337ms
+ ✓ Compiled in 4s (489 modules)
+ ✓ Compiled in 932ms (489 modules)
+ ✓ Compiled in 532ms (489 modules)
+ GET / 200 in 229ms
+ ✓ Compiled in 712ms (489 modules)
+ ✓ Compiled in 644ms (489 modules)
+ ✓ Compiled in 465ms (489 modules)
+ ✓ Compiled in 539ms (489 modules)
+ GET / 200 in 270ms
+ GET / 200 in 488ms
+ ✓ Compiled in 2.6s (489 modules)
+ ✓ Compiled in 476ms (251 modules)
+ ✓ Compiled in 521ms (489 modules)
+ ✓ Compiled /_not-found in 487ms (477 modules)
+ GET /images/Icon%20Content%20.svg 404 in 748ms
+ ✓ Compiled in 455ms (492 modules)
+ GET /images/Icon%20Content%20().svg 404 in 127ms
+ ✓ Compiled in 331ms (492 modules)
+ GET / 200 in 131ms
+ GET / 200 in 117ms
+ GET / 200 in 107ms
+ GET / 200 in 154ms
+ ✓ Compiled in 373ms (492 modules)
+ ✓ Compiled in 1041ms (492 modules)
+ GET /images 404 in 624ms
+ GET /images 404 in 52ms
+ ✓ Compiled in 383ms (492 modules)
+ ✓ Compiled in 306ms (492 modules)
+ GET /images/Icon%20Content%20().svg 404 in 78ms
+ ✓ Compiled in 367ms (492 modules)
+ GET / 200 in 123ms
+ GET / 200 in 122ms
+ ✓ Compiled in 2.1s (489 modules)
+ GET / 200 in 439ms
+ ✓ Compiled in 557ms (489 modules)
+ GET / 200 in 217ms
+ ✓ Compiled in 1978ms (489 modules)
+ ✓ Compiled in 890ms (489 modules)
+ ✓ Compiled in 646ms (489 modules)
+ GET / 200 in 421ms
+ GET / 200 in 122ms
+ ✓ Compiled in 698ms (489 modules)
+ GET / 200 in 249ms
+ GET / 200 in 143ms
+ GET / 200 in 125ms
+ GET / 200 in 104ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 556ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 850ms
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 196ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 94ms
+ GET / 200 in 164ms
+ ✓ Compiled in 1759ms (489 modules)
+ ✓ Compiled in 392ms (489 modules)
+ ✓ Compiled in 452ms (489 modules)
+ GET / 200 in 234ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 758ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 1040ms
+ GET / 200 in 272ms
+ GET / 200 in 144ms
+ GET / 200 in 119ms
+ ✓ Compiled in 894ms (489 modules)
+ ✓ Compiled in 1157ms (489 modules)
+ ✓ Compiled in 1769ms (489 modules)
+ GET / 200 in 239ms
+ ✓ Compiled /_not-found in 494ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 748ms
+ ✓ Compiled in 941ms (492 modules)
+ ✓ Compiled in 592ms (492 modules)
+ ✓ Compiled in 978ms (492 modules)
+ ✓ Compiled in 540ms (492 modules)
+ ✓ Compiled in 872ms (492 modules)
+ ✓ Compiled in 600ms (492 modules)
+ ✓ Compiled in 565ms (492 modules)
+ ✓ Compiled in 3.1s (489 modules)
+ GET / 200 in 501ms
+ GET / 200 in 196ms
+ GET / 200 in 130ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 573ms (492 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 892ms
+ ✓ Compiled in 1928ms (489 modules)
+ ✓ Compiled in 681ms (489 modules)
+ ✓ Compiled in 582ms (489 modules)
+ GET / 200 in 296ms
+ ✓ Compiled /_not-found in 200ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 432ms
+ ✓ Compiled in 1001ms (489 modules)
+ ✓ Compiled in 649ms (489 modules)
+ ✓ Compiled in 540ms (489 modules)
+ GET / 200 in 322ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 646ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 937ms
+ ✓ Compiled in 1390ms (489 modules)
+ ✓ Compiled in 782ms (489 modules)
+ ✓ Compiled in 1021ms (489 modules)
+ ✓ Compiled in 560ms (489 modules)
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 623ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 944ms
+ ✓ Compiled in 769ms (492 modules)
+ ✓ Compiled in 843ms (489 modules)
+ ✓ Compiled in 688ms (489 modules)
+ ✓ Compiled in 967ms (489 modules)
+ GET / 200 in 828ms
+ GET / 200 in 204ms
+ ✓ Compiled in 817ms (489 modules)
+ ✓ Compiled in 731ms (489 modules)
+ ✓ Compiled in 828ms (489 modules)
+ ✓ Compiled in 939ms (489 modules)
+ ✓ Compiled in 984ms (489 modules)
+ ✓ Compiled in 721ms (489 modules)
+ ✓ Compiled in 886ms (489 modules)
+ ✓ Compiled in 1230ms (489 modules)
+ ✓ Compiled in 846ms (489 modules)
+ ✓ Compiled in 650ms (489 modules)
+ ✓ Compiled in 863ms (489 modules)
+ ✓ Compiled /_not-found in 457ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 776ms
+ ✓ Compiled in 1001ms (489 modules)
+ ✓ Compiled in 1021ms (489 modules)
+ ✓ Compiled in 658ms (489 modules)
+ ✓ Compiled in 451ms (489 modules)
+ ✓ Compiled in 677ms (489 modules)
+ ✓ Compiled in 1272ms (489 modules)
+ GET / 200 in 356ms
+ ✓ Compiled in 558ms (489 modules)
+ ✓ Compiled in 1186ms (489 modules)
+ ✓ Compiled in 568ms (489 modules)
+ GET / 200 in 278ms
+ ✓ Compiled in 615ms (489 modules)
+ ✓ Compiled in 751ms (489 modules)
+ ✓ Compiled in 926ms (489 modules)
+ ✓ Compiled in 1610ms (489 modules)
+ ✓ Compiled in 1206ms (489 modules)
+ ✓ Compiled in 606ms (489 modules)
+ ✓ Compiled in 564ms (489 modules)
+ ✓ Compiled in 2.3s (489 modules)
+ GET / 200 in 294ms
+ ✓ Compiled in 3.2s (489 modules)
+ ✓ Compiled in 798ms (489 modules)
+ ✓ Compiled in 544ms (489 modules)
+ ✓ Compiled in 605ms (489 modules)
+ ✓ Compiled in 1252ms (489 modules)
+ ✓ Compiled in 1673ms (489 modules)
+ ✓ Compiled in 1277ms (489 modules)
+ ✓ Compiled in 1183ms (489 modules)
+ ✓ Compiled in 919ms (489 modules)
+ ✓ Compiled in 1355ms (489 modules)
+ ✓ Compiled in 887ms (489 modules)
+ ✓ Compiled in 997ms (489 modules)
+ ✓ Compiled in 767ms (489 modules)
+ ✓ Compiled in 840ms (489 modules)
+ GET / 200 in 328ms
+ ✓ Compiled in 1447ms (489 modules)
+ ✓ Compiled in 763ms (489 modules)
+ ✓ Compiled in 680ms (489 modules)
+ ✓ Compiled in 1305ms (489 modules)
+ ✓ Compiled in 636ms (489 modules)
+ ✓ Compiled in 503ms (489 modules)
+ ✓ Compiled in 681ms (489 modules)
+ ✓ Compiled in 978ms (489 modules)
+ GET / 200 in 275ms
+ GET / 200 in 196ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 511ms (477 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 769ms
+ ✓ Compiled in 728ms (492 modules)
+ ✓ Compiled in 517ms (253 modules)
+ ✓ Compiled in 2.5s (492 modules)
+ ✓ Compiled in 1356ms (489 modules)
+ ✓ Compiled in 852ms (489 modules)
+ GET / 200 in 282ms
+ ✓ Compiled in 834ms (489 modules)
+ ✓ Compiled in 1942ms (489 modules)
+ ✓ Compiled in 449ms (489 modules)
+ ✓ Compiled in 1053ms (489 modules)
+ ✓ Compiled in 508ms (489 modules)
+ ✓ Compiled in 665ms (489 modules)
+ ✓ Compiled in 1288ms (489 modules)
+ ✓ Compiled in 428ms (489 modules)
+ ✓ Compiled in 1664ms (489 modules)
+ GET / 200 in 351ms
+ ✓ Compiled in 1590ms (489 modules)
+ ✓ Compiled in 1254ms (489 modules)
+ ✓ Compiled in 484ms (489 modules)
+ ✓ Compiled in 835ms (489 modules)
+ ✓ Compiled in 2.6s (489 modules)
+ ✓ Compiled in 1543ms (489 modules)
+ ✓ Compiled in 513ms (489 modules)
+ ✓ Compiled in 1169ms (489 modules)
+ GET / 200 in 203ms
+ ✓ Compiled in 501ms (489 modules)
+ ✓ Compiled in 856ms (489 modules)
+ ✓ Compiled in 877ms (489 modules)
+ ✓ Compiled in 1084ms (489 modules)
+ ✓ Compiled in 399ms (489 modules)
+ ✓ Compiled in 1541ms (489 modules)
+ ✓ Compiled in 414ms (489 modules)
+ ✓ Compiled in 451ms (489 modules)
+ ✓ Compiled in 861ms (489 modules)
+ ✓ Compiled in 583ms (489 modules)
+ ✓ Compiled in 571ms (489 modules)
+ GET / 200 in 245ms
+ ✓ Compiled in 1171ms (489 modules)
+ ✓ Compiled in 802ms (489 modules)
+ GET / 200 in 284ms
+ ✓ Compiled in 861ms (489 modules)
+ ✓ Compiled in 655ms (489 modules)
+ ✓ Compiled in 1269ms (489 modules)
+ GET / 200 in 344ms
+ ✓ Compiled in 1492ms (489 modules)
+ ✓ Compiled in 453ms (489 modules)
+ ✓ Compiled in 771ms (489 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 380ms
+ GET / 200 in 130ms
+ ✓ Compiled in 687ms (489 modules)
+ ✓ Compiled in 638ms (489 modules)
+ ✓ Compiled in 738ms (489 modules)
+ ✓ Compiled in 1474ms (489 modules)
+ ✓ Compiled in 506ms (489 modules)
+ ✓ Compiled in 829ms (489 modules)
+ ✓ Compiled in 531ms (489 modules)
+ ✓ Compiled in 1870ms (489 modules)
+ GET / 200 in 287ms
+ GET / 200 in 227ms
+ GET / 200 in 204ms
+ ✓ Compiled in 1239ms (489 modules)
+ ✓ Compiled in 1499ms (489 modules)
+ ✓ Compiled in 555ms (489 modules)
+ ✓ Compiled in 625ms (489 modules)
+ ✓ Compiled in 435ms (489 modules)
+ ✓ Compiled in 483ms (489 modules)
+ ✓ Compiled in 1122ms (489 modules)
+ ✓ Compiled in 1260ms (489 modules)
+ ✓ Compiled in 478ms (489 modules)
+ ✓ Compiled in 423ms (489 modules)
+ ✓ Compiled in 502ms (489 modules)
+ ✓ Compiled in 824ms (489 modules)
+ ✓ Compiled in 473ms (489 modules)
+ ✓ Compiled in 636ms (489 modules)

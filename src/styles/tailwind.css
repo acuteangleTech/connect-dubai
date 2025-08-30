@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Global Colors */
+    --global-bg-1: #002b21;
+    --global-bg-2: #007bff;
+    --global-bg-3: #28a745;
+    --global-bg-4: #6f42c1;
+    --global-bg-5: #7ddaa4;
+    --global-bg-6: #dc3545;
+    --global-bg-7: #f0fff0;
+    --global-bg-8: #f2f2f2;
+    --global-bg-9: #fcfcfc;
+    --global-bg-10: #fd7e14;
+    --global-bg-11: #ffb969;
+    --global-bg-12: #ffffff;
+
+    /* Global Text Colors */
+    --global-text-1: #171717;
+    --global-text-2: #3d4841;
+    --global-text-3: #3d4842;
+    --global-text-4: #616161;
+    --global-text-5: #ffffff;
+    --global-text-6: #ffffffc6;
+
+    /* Header Colors */
+    --header-bg-1: #ffffff33;
+    --header-text-1: #002b21;
+
+    /* Button Colors */
+    --button-text-1: #050406;
+  }
+}
+
+@layer utilities {
+  /* Global Background */
+  .bg-global-1 { background-color: var(--global-bg-1); }
+  .bg-global-2 { background-color: var(--global-bg-2); }
+  .bg-global-3 { background-color: var(--global-bg-3); }
+  .bg-global-4 { background-color: var(--global-bg-4); }
+  .bg-global-5 { background-color: var(--global-bg-5); }
+  .bg-global-6 { background-color: var(--global-bg-6); }
+  .bg-global-7 { background-color: var(--global-bg-7); }
+  .bg-global-8 { background-color: var(--global-bg-8); }
+  .bg-global-9 { background-color: var(--global-bg-9); }
+  .bg-global-10 { background-color: var(--global-bg-10); }
+  .bg-global-11 { background-color: var(--global-bg-11); }
+  .bg-global-12 { background-color: var(--global-bg-12); }
+
+  /* Global Text */
+  .text-global-1 { color: var(--global-text-1); }
+  .text-global-2 { color: var(--global-text-2); }
+  .text-global-3 { color: var(--global-text-3); }
+  .text-global-4 { color: var(--global-text-4); }
+  .text-global-5 { color: var(--global-text-5); }
+  .text-global-6 { color: var(--global-text-6); }
+
+  /* Header */
+  .bg-header-1 { background-color: var(--header-bg-1); }
+  .text-header-1 { color: var(--header-text-1); }
+
+  /* Button */
+  .text-button-1 { color: var(--button-text-1); }
+}
+
+/* Subtle, reusable animations and hovers */
+@layer utilities {
+  /* Fade in */
+  @keyframes cd-fade-in {
+    from { opacity: 0 }
+    to { opacity: 1 }
+  }
+  .anim-fade-in { animation: cd-fade-in 500ms ease-out both; }
+
+  /* Fade in and lift slightly */
+  @keyframes cd-fade-in-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .anim-fade-in-up { animation: cd-fade-in-up 600ms ease-out both; }
+
+  /* Gentle hover lift for cards */
+  .hover-card { @apply transition-transform duration-300 ease-out hover:-translate-y-1 hover:shadow-lg; }
+
+  /* Smooth color/opacity transitions for links */
+  .hover-link { @apply transition-colors duration-200 hover:opacity-90; }
+
+  /* Slight scale on images */
+  .hover-image { @apply transition-transform duration-300 ease-out hover:scale-[1.02]; }
+}
